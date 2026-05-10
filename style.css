@@ -1,0 +1,148 @@
+body{
+    margin:0;
+    background:#f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+
+.sidebar{
+    height:100vh;
+    background:#111827;
+    color:white;
+    position:fixed;
+    width:250px;
+    left:0;
+    top:0;
+    transition:0.4s;
+}
+
+.sidebar h1{
+    font-weight:bold;
+    text-align:center;
+    padding-top:30px;
+    margin-bottom:40px;
+}
+
+.sidebar .nav-link{
+    color:white;
+    font-size:20px;
+    margin:10px;
+    padding:12px 20px;
+    border-radius:10px;
+}
+
+.sidebar .nav-link:hover{
+    background:#2563eb;
+}
+
+.active-menu{
+    background:#2563eb;
+}
+
+/* Main Content */
+
+.main-content{
+    margin-left:250px;
+    padding:30px;
+}
+
+/* Topbar */
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.menu-icon{
+    font-size:30px;
+}
+
+.admin-profile{
+    font-size:22px;
+}
+
+/* Cards */
+
+.dashboard-card{
+    color:white;
+    border:none;
+    border-radius:15px;
+    padding:20px;
+}
+
+.card-icon{
+    font-size:45px;
+    background:rgba(255,255,255,0.2);
+    padding:15px;
+    border-radius:15px;
+}
+
+.blue-card{
+    background:#2563eb;
+}
+
+.green-card{
+    background:#16a34a;
+}
+
+.red-card{
+    background:#ef4444;
+}
+
+/* Table */
+
+.table-container{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-top:30px;
+}
+
+.status-completed{
+    background:#d1fae5;
+    color:#059669;
+    padding:6px 12px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.status-upcoming{
+    background:#fef3c7;
+    color:#d97706;
+    padding:6px 12px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.view-btn{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:8px 18px;
+    border-radius:8px;
+}
+
+footer{
+    text-align:center;
+    margin-top:40px;
+    color:gray;
+}
+
+/* Hide Sidebar */
+
+.hide-sidebar{
+    left:-250px;
+}
+
+/* Smooth Animation */
+
+.sidebar{
+    transition:0.4s;
+    left:0;
+}
+.hide-sidebar{
+    left:-250px;
+}
